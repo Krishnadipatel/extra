@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: red;
+}
+.wrapper {
+  display: flex;
+  /* Flex container */
+  justify-content: center;
+  /* Center children horizontally */
+  align-items: center;
+  /* Center children vertically */
+  height: 100%;
+  /* Full height of the body */
+}
+.container {
+  width: 50vw;
+  height: 50vh;
+  background-color: yellow;
+  border: 1px dashed black;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.content {
+  background-color: lightgreen;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.text {
+  background-color: lightblue;
+  height: 100%;
+}
